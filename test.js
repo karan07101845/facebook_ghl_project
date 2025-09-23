@@ -25,6 +25,7 @@ export const runPuppeteerScript = async () => {
         ]
       });
 
+      
       const page = await browser.newPage();
       // If you need authentication, add it here (not included for safety)
 
